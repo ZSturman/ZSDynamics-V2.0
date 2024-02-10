@@ -4,7 +4,7 @@ const AboutText = () => {
   return (
     <div className="about-text-container">
       <div className="about-content">
-        <div>Hi, I'm Zachary,</div>
+        <div>Hi, I'm Zachary.</div>
         <p>
           I am a Software Engineer who has been mastering the art of Googling
           error messages for 5 years.
