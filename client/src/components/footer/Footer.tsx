@@ -1,7 +1,8 @@
-import Resume from "../../public/ZacharySturmanResume.pdf";
 
 // styles
 import "./Footer.scss";
+
+const Resume = "https://zacharysturman.com/resume";
 
 const Footer = () => {
   const subjectLine: string =
@@ -79,8 +80,8 @@ const Footer = () => {
                 </li>
                 <li>
                   {" "}
-                  <a href="[phone removed]" target="_blank">
-                    [phone removed]
+                  <a href="https://zacharysturman.com" target="_blank">
+                    zacharysturman.com
                   </a>
                 </li>
               </ul>

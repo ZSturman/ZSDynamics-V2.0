@@ -43,7 +43,7 @@ class Mail(Resource):
             print("Data: ",data)
             msg = Message("Contact Form Submission",
                           sender=data['email'],
-                          recipients=["zasturman@gmail.com", "zacharysturman@zsdynamics.com"])
+                          recipients=["zasturman@gmail.com"])
             msg.body = f"Name: {data['name']}\nEmail: {data['email']}\nMessage: {data['message']}"
             mail.send(msg)
             response_data = {"message": "Email sent successfully"}

@@ -1,7 +1,8 @@
-import { FaGithub, FaLinkedin, FaPhone, FaEnvelope } from "react-icons/fa";
+import { FaGithub, FaLinkedin, FaEnvelope } from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6";
 import { IoReader } from "react-icons/io5";
-import Resume from "../../public/ZacharySturmanResume.pdf"
+
+const Resume = "https://zacharysturman.com/resume";
 
 const SocialMediaBtns = () => {
   const subjectLine: string =
@@ -37,13 +38,6 @@ const SocialMediaBtns = () => {
         className="social-media-btn"
       >
         <FaXTwitter />
-      </a>
-      <a
-        href="[phone removed]"
-        target="_blank"
-        className="social-media-btn"
-      >
-        <FaPhone />
       </a>
       <a
         href={`mailto:zasturman@gmail.com?subject=${encodeURIComponent(

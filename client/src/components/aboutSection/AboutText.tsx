@@ -1,4 +1,4 @@
-import Resume from "../../public/ZacharySturmanResume.pdf";
+const Resume = "https://zacharysturman.com/resume";
 
 const AboutText = () => {
   return (
@@ -6,17 +6,7 @@ const AboutText = () => {
       <div className="about-content">
         <div>Hi, I'm Zachary.</div>
         <p>
-          I am a Software Engineer who has been mastering the art of Googling
-          error messages for 5 years.
-        </p>
-        <p>
-          Originally from Kansas City, Missouri, I'm currently soaking up the
-[removed]
-          until October 2024.
-        </p>
-        <p>
-          I hold a Bachelor's Degree in Film and Technology from Full Sail
-          University in Orlando, Florida.
+          I hold a Bachelor of Science in Film from Full Sail University.
         </p>
         <p>
           In times of productive leisure, I like to study up on new
